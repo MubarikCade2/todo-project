@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  <title>todo App</title>
+  
+</head>
+
+<body>
+
+  <div class="todo-app">
+      <p class="js-error-handle error-handler" role="status" aria-live="polite"></p>
+        <div class="Todo-input-container">
+
+            <div class="todo-name-box">
+                <label for="todo-name">Todo name</label>
+                <input 
+                id="todo-name"
+                type="text"
+                class="js-add-name add-name"
+                placeholder="Todo List"
+                >
+            </div>
+
+            <div class="todo-date-box">
+                <label for="todo-date">Todo date</label>
+                <input 
+                id="todo-date"
+                type="date"
+                class="js-add-date date-button"
+                >
+            </div>
+
+            <button
+            type="button"
+            class="js-add-button add-button"
+            >Add</button>
+        </div>
+        
+    <div class="displayTodo todo-display-container"></div>
+      
+</div>
+<script src="todo.js"></script>
+</body>
+</html>
