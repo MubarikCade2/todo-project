@@ -2,48 +2,11 @@
 // Model 
 
 
-const todoList = [{
-  name: 'Start Quran',
-  date: '2026-11-03'
-}, 
+const todoList = JSON.parse(localStorage.getItem('Todo')) || [];
 
-{
-  name: 'Read Quran',
-  date: '2026-11-05'
-},
-
-{
-  name: 'Start Exercise',
-  date: '2026-12-01'
-},
-
-{
-  name: 'Compelete Exercise',
-  date: '2026-12-06'
-},
-{
-  name: 'Start Reading',
-  date: '2026-12-16'
-}, 
-{
-  name: 'Compelete Reading',
-  date: '2026-12-29'
-},
-{
-  name: 'Go Vacation',
-  date: '2026-12-30'
-},
-{
-  name: 'Start Quran',
-  date: '2026-11-03'
-}, 
-
-{
-  name: 'Start Exercise',
-  date: '2026-12-01'
+function saveTodoStorage(){
+localStorage.setItem('Todo', JSON.stringify(todoList));
 }
-
-];
 
 
 function validateTodo(name, date ){
@@ -139,7 +102,7 @@ if (message !== true){
 }
 
 addTodo(name, date);
-
+saveTodoStorage();
 todoName.value = '';
 todoDate.value = '';
 renderTodoHtml();
@@ -155,6 +118,7 @@ displayTodo.addEventListener('click', (event) => {
 if(!button) return;
 const index =  Number(button.dataset.index);
 deleteTodo(index); // rund todo delete funcionn inside model 
+saveTodoStorage(); // i call it also there 
 renderTodoHtml(); // tell the view to render html 
 });
 
