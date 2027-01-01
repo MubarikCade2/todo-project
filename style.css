@@ -88,7 +88,7 @@ min-height: 0px;
 
 .todo-container{
   display: grid;
-  grid-template-columns: minmax(40px, 1fr) minmax(40px, 120px) auto;
+  grid-template-columns: minmax(40px, 1fr) minmax(40px, 120px) auto auto;
   align-items: center;
   gap: 10px;
   padding: 8px 4px;
@@ -111,6 +111,7 @@ min-height: 0px;
   overflow-wrap: anywhere;
 
 }
+ .edit-button,
 .delete-button{
   border: none;
   background-color: rgb(248, 23, 23);
@@ -120,6 +121,10 @@ min-height: 0px;
   font-size: 14px;
   font-weight: bold;
   cursor: pointer;
+}
+
+.edit-button{
+  background-color: rgb(59, 126, 233);
 }
 .todo-name-box,
 .todo-date-box {
